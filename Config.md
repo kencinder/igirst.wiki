@@ -1,5 +1,7 @@
 ## Config (igirst.cfg)
 
+Defaults are set for everything mandatory except your ROM input path
+
 ### Path to IGIR
 > An absolute or relative path from IGIRST.SH to the IGIR Exectuable
 
@@ -63,7 +65,7 @@ You can utilize them for your report name eg; `atari_2600_report="${atari_2600_i
 > IGIR commands to use other than COPY, MOVE or REPORT\
 If using clean with `--clean-backup`, you may use input/output variables\
 eg; `atari_2600_command_add="clean --clean-backup $_2600_output_move/../backup"` moves "unused" to a "backup" directory 1 level up from `output_move`\
-If you use `clean` without `clean-backup` a warning prompt will be presented as a safeguard
+A safety check is done for `clean` that requires confirmation if `--clean-backup` isn't also used
 
 ### ROM Options
 > Set IGIR options you want to use here\
