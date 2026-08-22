@@ -64,7 +64,7 @@ You can utilize them for your report name eg; `atari_2600_report="${atari_2600_i
 ### Additional IGIR Commands
 > IGIR commands to use other than COPY, MOVE or REPORT\
 If using clean with `--clean-backup`, you may use input/output variables\
-eg; `atari_2600_command_add="clean --clean-backup $_2600_output_move/../backup"` moves "unused" to a "backup" directory 1 level up from `output_move`\
+eg; `atari_2600_command_add="clean --clean-backup $atari_2600_output_move/../backup"` moves "unused" to a "backup" directory 1 level up from `atari_2600_output_move`\
 A safety check is done for `clean` that requires confirmation if `--clean-backup` isn't also used
 
 ### ROM Options
